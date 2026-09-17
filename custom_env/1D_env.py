@@ -22,7 +22,7 @@ class environment_1D(gym.Env):
 
     def _get_obs(self):
         return {"llm":self.llm_location, "target":self.target_location}
-     
+        
     def _get_info(self):
         return {"distance": abs(self.llm_location[0] - self.target_location[0])}
     
